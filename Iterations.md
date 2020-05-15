@@ -1,4 +1,4 @@
-### Iteration 1: Basic game functionality and movement
+# Iteration 1: Basic game functionality and movement
 Game Controller - Callum  ** - DONE**
 GameState - Tahsin - DONE
 GameResources - Dabin  **- DONE**
