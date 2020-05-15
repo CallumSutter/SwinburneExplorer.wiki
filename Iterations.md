@@ -37,9 +37,13 @@ The use of trello wasn't really used this week and could be utilized a lot more 
 
 # Iteration 2: Add assets including photos, sounds, maps and flush out any errors or bugs with basic functionality.
 Building - Tahsin - (Groundwork has been completed. Need further work to be implemented fully)
+
 Improving Game controller functionality - Callum/Jayden ** - DONE**
+
 Classroom - Tahsin (ground work has been completed. Need further work to be implemented fully)
+
 UI- Jayden/Alex (adding arrows and + adding pictures regarding university directions.)  **- DONE**
+
 Map - Alex  **- DONE**
 
 
@@ -76,14 +80,23 @@ Similarly keep using trello as well to keep an eye on tasks needing to be comple
 
 # Iteration 3: Add quests and objectives. Add any further extended ideas. Flush out any bugs or errors and deliver the final game. 
 Objectives- Jayden **- DONE**
+
 Refactoring (improving code functionality and readability) - Alex (still needs to be completed) 
+
 Inclusive testing on multiple locations (checking if it fits well with the current game) -  Callum (done mostly, still needs some work)
+
 Introduce building and classrooms fully - Jayden, Tahsin **- DONE**
+
 Including enter building button on UI - Jayden, Alex **- DONE**
+
 Splash screen Main menu (choose which route to choose) - Jayden **- DONE**
+
 Building information- Alex (needs to be worked in)
+
 Navigation arrow (gray out or hide) - Alex **- DONE**
+
 More photos - Tahsin **- DONE** **(still needs bit more pictures)**
+
 Bug fixes - Everyone **- DONE**
 
 ## Iteration 3 review:
@@ -122,16 +135,27 @@ The use of trello was great before, but using toggle in conjunction with trello 
 # Iteration 4 bug fixing, improving UI design, improving locations, finalise any documents, prepare for presentation:
 
 Fix UI buttons (Fix main menu button) - Jayden
+
 Add the starting point for the student car park - Jayden
+
 Add building information - Jake
+
 Add building info UI stuff - Dabin
+
 Create the final documentation including product backlogs, iteration backlogs, and all iteration reviews and retrospectives. Including information about implemented style of development and use of applying this style. - Jake
+
 Add a main menu button that takes you to the main menu - Jayden
-Better looking UI and splash screen (Fix UI Colour scheme)
+
+Better looking UI and splash screen (Fix UI Colour scheme) - Jayden
+
 Another entrance point to TD building - Callum
+
 Add more photos with linking issues - Tahsin
+
 Refactoring - Dabin, Jayden
+
 Testing more locations to see if everything is going smoothly - Tahsin
+
 Creating and fixing the wiki - everyone
 Page 1 Home: Jayden
 Page 2 Assets: Tahsin
@@ -144,6 +168,6 @@ Page 9: User interface: Callum
  
 Fix any noticeable bugs after completion of Iteration 3
 
-**## Iteration 4 review:**
+## Iteration 4 review:
 
-**## Iteration 4 retrospective:**
+## Iteration 4 retrospective:
