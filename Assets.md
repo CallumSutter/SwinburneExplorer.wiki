@@ -1,4 +1,4 @@
-Images
+### Images
 - Main menu background image (Swinburne)
 - Scroll image (for objectives)
 - Map icon (generic)
@@ -9,15 +9,15 @@ Images
 - loading bar (rectangle)
 - Location images (various locations around Swinburne University of Technology Hawthorn)
 
-Background Music
+### Background Music
 - Default background music (national anthem)
 
-Sound Effects
+### Sound Effects
 - Map opening sound
 - Correct location sound
 - Incorrect location sound
 - Button click sound
 
-Fonts
+### Fonts
 - Arial
 - gameFont (name of font)
