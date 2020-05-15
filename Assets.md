@@ -5,6 +5,8 @@ Images
 - Fullscreen map (of Swinburne)
 - Building information icon
 - Swinburne logo (loading screen)
+- Arrows
+- loading bar (rectangle)
 - Location images (various locations around Swinburne University of Technology Hawthorn)
 
 Background Music
@@ -18,3 +20,4 @@ Sound Effects
 
 Fonts
 - Arial
+- gameFont (name of font)
