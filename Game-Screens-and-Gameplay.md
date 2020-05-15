@@ -1,13 +1,13 @@
-# Loading Screen
+## Loading Screen
 
-# Home Screen
+## Home Screen
 
-# Travelling Screen
+## Travelling Screen
 
-# Fullscreen Map
+## Fullscreen Map
 
-# In a Building
+## In a Building
 
-# In a Classroom
+## In a Classroom
 
-# Objective Complete Screen
+## Objective Complete Screen
