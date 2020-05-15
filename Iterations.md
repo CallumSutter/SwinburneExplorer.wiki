@@ -8,7 +8,7 @@ Path - Jayden  **- DONE**
 IDraw (interface) - Tahsin  **- DONE**
 UI - Tahsin  **- DONE**
 
-**## Iteration 1 review:**
+## Iteration 1 review:
 Due to preparation in the design stage of creating the uml diagram and designing what the project will sort of look like in terms of connectivity and what aspects will be needed, the team found it a lot easier to start the project. Everyone was able to successfully create the basis of the classes and connect them all together just fine without any issues. From this iteration the user was able to swap between locations and the console gave feedback that the arrow system was working correctly, but instead of actual photo assets, we just used stock images. However unfortunately we were unable to get automation testing to work as it kept asking for a xml file which none of us had any prior knowledge or couldn't find any way to get it working, however we did follow continuous testing principles and test every function as we went.
 
 
