@@ -1,8 +1,7 @@
 # All Different Screens Throughout the Game
 
 ### Loading Screen
-![]([[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]])
-
+![](https://github.com/CallumSutter/SwinburneExplorer/blob/master/WikiPictures/buildinginside.PNG)
 ### Home Screen
 
 ### Travelling Screen
