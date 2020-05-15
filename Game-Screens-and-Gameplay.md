@@ -1,7 +1,7 @@
 # All Different Screens Throughout the Game
 
 ### Loading Screen
-
+![]([[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]])
 
 ### Home Screen
 
