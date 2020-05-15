@@ -1,5 +1,5 @@
 # Iteration 1: Basic game functionality and movement
-Game Controller - Callum  ** - DONE**
+Game Controller - Callum  **- DONE**
 
 GameState - Tahsin **- DONE**
 
