@@ -1,13 +1,15 @@
-## Loading Screen
+# All Different Screens Throughout the Game
 
-## Home Screen
+### Loading Screen
 
-## Travelling Screen
+### Home Screen
 
-## Fullscreen Map
+### Travelling Screen
 
-## In a Building
+### Fullscreen Map
 
-## In a Classroom
+### In a Building
 
-## Objective Complete Screen
+### In a Classroom
+
+### Objective Complete Screen
