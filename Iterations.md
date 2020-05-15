@@ -1,11 +1,18 @@
 # Iteration 1: Basic game functionality and movement
 Game Controller - Callum  ** - DONE**
-GameState - Tahsin - DONE
+
+GameState - Tahsin **- DONE**
+
 GameResources - Dabin  **- DONE**
+
 Player - Dabin  **- DONE**
+
 Location - Jayden  **- DONE**
+
 Path - Jayden  **- DONE**
+
 IDraw (interface) - Tahsin  **- DONE**
+
 UI - Tahsin  **- DONE**
 
 ## Iteration 1 review:
