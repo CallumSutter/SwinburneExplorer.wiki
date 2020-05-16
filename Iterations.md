@@ -81,7 +81,7 @@ Similarly keep using trello as well to keep an eye on tasks needing to be comple
 # Iteration 3: Add quests and objectives. Add any further extended ideas. Flush out any bugs or errors and deliver the final game. 
 Objectives- Jayden **- DONE**
 
-Refactoring (improving code functionality and readability) - Alex **(still needs to be completed) **
+Refactoring (improving code functionality and readability) - Alex **(still needs to be completed)**
 
 Inclusive testing on multiple locations (checking if it fits well with the current game) -  Callum **(done mostly, still needs some work)**
 
@@ -91,7 +91,7 @@ Including enter building button on UI - Jayden, Alex **- DONE**
 
 Splash screen Main menu (choose which route to choose) - Jayden **- DONE**
 
-Building information- Alex (needs to be worked in)
+Building information- Alex **(needs to be worked in)**
 
 Navigation arrow (gray out or hide) - Alex **- DONE**
 
