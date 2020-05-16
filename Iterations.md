@@ -40,7 +40,7 @@ Building - Tahsin - (Groundwork has been completed. Need further work to be impl
 
 Improving Game controller functionality - Callum/Jayden ** - DONE**
 
-Classroom - Tahsin (ground work has been completed. Need further work to be implemented fully)
+Classroom - Tahsin **(ground work has been completed. Need further work to be implemented fully)**
 
 UI- Jayden/Alex (adding arrows and + adding pictures regarding university directions.)  **- DONE**
 
@@ -81,9 +81,9 @@ Similarly keep using trello as well to keep an eye on tasks needing to be comple
 # Iteration 3: Add quests and objectives. Add any further extended ideas. Flush out any bugs or errors and deliver the final game. 
 Objectives- Jayden **- DONE**
 
-Refactoring (improving code functionality and readability) - Alex (still needs to be completed) 
+Refactoring (improving code functionality and readability) - Alex **(still needs to be completed) **
 
-Inclusive testing on multiple locations (checking if it fits well with the current game) -  Callum (done mostly, still needs some work)
+Inclusive testing on multiple locations (checking if it fits well with the current game) -  Callum **(done mostly, still needs some work)**
 
 Introduce building and classrooms fully - Jayden, Tahsin **- DONE**
 
