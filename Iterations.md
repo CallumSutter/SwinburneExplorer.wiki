@@ -36,9 +36,9 @@ The use of trello wasn't really used this week and could be utilized a lot more 
 
 
 # Iteration 2: Add assets including photos, sounds, maps and flush out any errors or bugs with basic functionality.
-Building - Tahsin - (Groundwork has been completed. Need further work to be implemented fully)
+Building - Tahsin - **(Groundwork has been completed. Need further work to be implemented fully)**
 
-Improving Game controller functionality - Callum/Jayden ** - DONE**
+Improving Game controller functionality - Callum/Jayden **- DONE**
 
 Classroom - Tahsin **(ground work has been completed. Need further work to be implemented fully)**
 
