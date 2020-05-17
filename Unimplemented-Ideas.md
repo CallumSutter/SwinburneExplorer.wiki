@@ -1,1 +1,5 @@
-blah
+## IDEA 1: Player is able to rotate their perspective while staying in the same spot.
+This idea was to allow the player to change its perspective and rotate while being in the same position, this will enable the player to better navigate around the university and get a better grasp of their surroundings. However due to the lengthy time it takes to code the navigation between locations, if we were to code every perspective for every picture, not only will it take considerable amount of time to take all the photos but to code everything together will take to much time. 
+
+## IDEA 2: Player has to bring items to class.
+This idea was to give the player some skills in preparing their resources for school, resources being items such as laptops, textbooks, and utensils. Based on the route chosen the player will have 'subjects' to go to with each subject containing necessary items to be brought, when the player chooses the route to take it will bring up a list of items that can be brought, which the player will have to choose all items he will need for the classes he has that day.
