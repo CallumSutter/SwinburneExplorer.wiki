@@ -3,4 +3,5 @@ Click image for high quality image.
 <a href="https://ibb.co/YjT7dTv"><img src="https://i.ibb.co/x58Sg8V/sequence.png" alt="sequence" border="0"></a>
 
 # Class Diagram
-![](https://github.com/CallumSutter/SwinburneExplorer/blob/master/WikiPictures/ClassDiagram1.png)
+Click image for high quality image.
+<a href="https://ibb.co/cJH6PZS"><img src="https://ibb.co/cJH6PZS" alt="sequence" border="0"></a>
