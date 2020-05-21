@@ -4,4 +4,4 @@ Click image for high quality image.
 
 # Class Diagram
 Click image for high quality image.
-<a href="https://ibb.co/cJH6PZS"><img src="https://ibb.co/cJH6PZS" alt="sequence" border="0"></a>
+<a href="https://ibb.co/cJH6PZS"><img src="https://i.ibb.co/Jn4vNGw/Class-Diagram1.png" alt="class diagram" border="0"></a>
