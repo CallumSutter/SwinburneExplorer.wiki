@@ -6,12 +6,13 @@ However, there are instances of what we are referring to as â€œnavigation bugsâ€
 
 Below are details of bugs we have discovered in our program. Some of these have been resolved, while others still need to be worked on.
 
--ATC/EN area extremely confusing to navigate
--AS Navigation confusing, includes heavy backward movement
--ATC Building (Back) : Brought up a white screen when going left.
--WestSide1 and WestSide2 swapped
--AGSE side entrance showed a picture of the front entrance
--GrassPath1 location skipped the whole path and went directly to train station
--When leaving the train station, it skipped ahead causing confusion. (RESOLVED)
--toLodges path not smooth (RESOLVED)
+
+* ATC/EN area extremely confusing to navigate
+* AS Navigation confusing, includes heavy backward movement
+* ATC Building (Back) : Brought up a white screen when going left.
+* WestSide1 and WestSide2 swapped
+* AGSE side entrance showed a picture of the front entrance
+* GrassPath1 location skipped the whole path and went directly to train station
+* When leaving the train station, it skipped ahead causing confusion. (RESOLVED)
+* toLodges path not smooth (RESOLVED)
 
