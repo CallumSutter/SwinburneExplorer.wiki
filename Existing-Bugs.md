@@ -1,4 +1,4 @@
-**Bugs: **
+** Bugs: **
 
 As a result of using test driven development and continuous testing, there are no major functional bugs in our game at this stage. The player has the ability to pick their start location, navigate the campus, enter buildings and classrooms, and complete objectives smoothly.
 
