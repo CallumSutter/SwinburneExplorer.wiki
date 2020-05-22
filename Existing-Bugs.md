@@ -12,7 +12,9 @@ Below are details of bugs we have discovered in our program. Some of these have 
 * ATC Building (Back) : Brought up a white screen when going left.
 * WestSide1 and WestSide2 swapped
 * AGSE side entrance showed a picture of the front entrance
-* GrassPath1 location skipped the whole path and went directly to train station
-* When leaving the train station, it skipped ahead causing confusion. (RESOLVED)
-* toLodges path not smooth (RESOLVED)
-
+* toTrain7 location skipped the whole path and went directly to train station
+* toTrain13 switches perspective when moving forward
+* When leaving the train station, it skipped ahead causing confusion. (**RESOLVED**)
+* toLodges path not smooth (**RESOLVED**)
+* toTrain15 goes forward to wrong location (**RESOLVED**)
+* Pathway to Burwood Rd from beside AMDC confusing (**RESOLVED**)
